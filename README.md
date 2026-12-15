@@ -54,11 +54,11 @@ crm-lifecycle-etl-assignment/
 
 ### Extract
 Reads 5 CSV files from `data/raw/`:
-- `leads.csv` (259 rows)
-- `activities.csv` (963 rows)
-- `opportunities.csv` (99 rows)
-- `orders.csv` (68 rows)
-- `tickets.csv` (82 rows)
+- `leads.csv` 
+- `activities.csv` 
+- `opportunities.csv` 
+- `orders.csv` 
+- `tickets.csv` 
 
 ### Transform
 1. **Parse & Validate**: Dates (3 formats), currency (`$5,000` → 5000), emails, countries, statuses
