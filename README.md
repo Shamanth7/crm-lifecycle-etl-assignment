@@ -33,21 +33,21 @@ for q in open('sql/analytics.sql').read().split(';'):
 ```
 crm-lifecycle-etl-assignment/
 ├── config/
-│   └── routing_rules.json      # Lead score weights, thresholds, team mapping, precedence
+│   └── routing_rules.json     
 ├── data/
-│   └── raw/                    # Input CSV files (leads, activities, opportunities, orders, tickets)
+│   └── raw/                   
 ├── docs/
-│   ├── lifecycle_design.md     # Part A: Stage definitions, team ownership, business rules
-│   └── decisions.md            # Assumptions, trade-offs, rule-change handling
-├── output/                     # Generated team queues + rejects.csv
+│   ├── lifecycle_design.md    
+│   └── decisions.md           
+├── output/                    
 ├── sql/
-│   └── analytics.sql           # Part C: 5 analytical queries + results
+│   └── analytics.sql           
 ├── src/
-│   └── etl.py                  # Main pipeline (extract, transform, classify, load)
+│   └── etl.py                 
 ├── tests/
-│   └── test_etl.py             # Unit tests for parsing, classification, config
-├── warehouse.duckdb            # Local analytical warehouse (created on run)
-└── README.md                   # This file
+│   └── test_etl.py            
+├── warehouse.duckdb           
+└── README.md                   
 ```
 
 ## Pipeline Overview
