@@ -1,0 +1,61 @@
+{
+  "lead_score_weights": {
+    "call": 15,
+    "meeting": 15,
+    "demo_request": 12,
+    "form_submit": 8,
+    "web_visit": 3,
+    "email_open": 2
+  },
+  "thresholds": {
+    "mql_min_score": 30,
+    "sql_min_score": 60,
+    "dormant_days": 180,
+    "reactivation_days": 30,
+    "onboarding_days": 30,
+    "renewal_window_days": 90,
+    "at_risk_contract_days": 30
+  },
+  "precedence_order": [
+    "customer_renewal_window",
+    "customer_at_risk",
+    "customer_onboarding",
+    "opportunity",
+    "sql",
+    "winback",
+    "customer_active",
+    "mql",
+    "reactivation",
+    "dormant",
+    "lost",
+    "subscriber"
+  ],
+  "team_mapping": {
+    "subscriber": "Marketing Nurture",
+    "mql": "Marketing Nurture",
+    "sql": "Inside Sales",
+    "opportunity": "Enterprise Sales",
+    "customer_onboarding": "Customer Success (Onboarding)",
+    "customer_active": "Account Management",
+    "customer_at_risk": "Customer Success (Onboarding)",
+    "customer_renewal_window": "Renewals",
+    "dormant": "Marketing Nurture",
+    "lost": "Win-back",
+    "winback": "Win-back",
+    "reactivation": "Inside Sales"
+  },
+  "priority_mapping": {
+    "customer_renewal_window": "P0",
+    "customer_at_risk": "P0",
+    "customer_onboarding": "P1",
+    "opportunity": "P1",
+    "sql": "P2",
+    "customer_active": "P3",
+    "winback": "P2",
+    "mql": "P3",
+    "reactivation": "P2",
+    "subscriber": "P4",
+    "dormant": "P4",
+    "lost": "P5"
+  }
+}
