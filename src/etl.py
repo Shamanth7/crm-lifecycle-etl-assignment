@@ -1,9 +1,3 @@
-#!/usr/bin/env python3
-"""
-CRM Lifecycle ETL Pipeline
-Extracts, transforms, classifies, and routes CRM leads to team work queues.
-"""
-
 import csv
 import json
 import logging
