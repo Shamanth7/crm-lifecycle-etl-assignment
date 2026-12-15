@@ -179,7 +179,3 @@ See `docs/decisions.md` for:
 - Static lead score weights (explainable)
 - Single-stage assignment (requirement)
 - DuckDB for zero-config warehouse
-
-## Time Box
-
-Built within 4-6 hour target. See `docs/decisions.md` for what I'd add with more time.
