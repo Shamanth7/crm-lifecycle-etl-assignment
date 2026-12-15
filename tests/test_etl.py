@@ -1,8 +1,3 @@
-#!/usr/bin/env python3
-"""
-Tests for CRM Lifecycle ETL Pipeline
-"""
-
 import pytest
 import json
 from datetime import date, timedelta
